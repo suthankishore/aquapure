@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "925044873938",
+    "project_id": "aquapure-app-fb6dc",
+    "storage_bucket": "aquapure-app-fb6dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:925044873938:android:ba3ec8d7af1df16ad2ab0b",
+        "android_client_info": {
+          "package_name": "com.aquapure.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeGzPX3ytgsQNNbr_QTv4D5YvjYbiCPA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,8 +1,31 @@
+# Dependencies & build outputs
 node_modules/
 dist/
-.env
-.env.local
-.env.*.local
 .vercel
 *.log
 .DS_Store
+
+# Environment files & secret keys
+.env
+.env.local
+.env.*.local
+*service-account*.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+*.pem
+*.key
+*.jks
+*.keystore
+
+# Capacitor / Android generated & heavy folders
+mobile-app/android/app/build/
+mobile-app/android/capacitor-cordova-android-plugins/build/
+mobile-app/android/.gradle/
+mobile-app/android/.idea/
+mobile-app/android/local.properties
+mobile-app/android/app/src/main/assets/public/
+*.apk
+*.aab
+
+# Local-only generated product photos
+real_products/
